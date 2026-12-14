@@ -63,7 +63,7 @@ export const PORTFOLIO_CONFIG = {
     highlights: [
       { label: 'Focus', value: 'Full-Stack Web Engineering & REST APIs' },
       { label: 'Problem Solving', value: '300+ DSA Problems on LeetCode' },
-      { label: 'Hackathons', value: 'Tech Trivia 2.0 Runner-up & SIH 2026' },
+      { label: 'Hackathons', value: 'Tech Trivia 2.0 Runner-up' },
       { label: 'Location', value: 'Bihar, India' },
     ],
   },
@@ -98,7 +98,7 @@ export const PORTFOLIO_CONFIG = {
     {
       id: 'databases-tools',
       title: 'Databases & Tools',
-      items: ['MongoDB', 'MySQL', 'Git', 'GitHub', 'VS Code', 'Postman'],
+      items: ['MongoDB', 'MySQL', 'Git', 'GitHub', 'Docker', 'Kubernetes', 'VS Code', 'Postman'],
     },
     {
       id: 'core-cs',
@@ -215,8 +215,8 @@ export const PORTFOLIO_CONFIG = {
       technicalImplementation:
         'Implemented with React.js, Tailwind CSS, shadcn/ui primitives, Framer Motion, React Router, Recharts, TanStack React Query, and Supabase (PostgreSQL migrations and authentication) across customer, designer, and delivery partner dashboards.',
       contribution:
-        'Built the frontend interface, multi-role navigation flows, responsive layouts, and GitHub Pages deployment configuration.',
-      statusNote: 'Deployed frontend with Supabase backend integration',
+        'Built the frontend interface, interactive user components, multi-role navigation flows, responsive layouts, and deployment workflows.',
+      statusNote: 'Live application with full-stack integration',
       techStack: [
         'React.js',
         'Tailwind CSS',
@@ -226,7 +226,7 @@ export const PORTFOLIO_CONFIG = {
         'Supabase',
       ],
       githubUrl: 'https://github.com/rajdivyanshucse/neovogue',
-      liveUrl: 'https://rajdivyanshucse.github.io/neovogue/',
+      liveUrl: 'https://neovouge.in',
       screenshot: null,
       previewMeta: {
         label: 'ABSTRACT ARCHITECTURE PREVIEW',
@@ -267,8 +267,7 @@ export const PORTFOLIO_CONFIG = {
         'FastAPI',
       ],
       githubUrl: 'https://github.com/rajdivyanshucse/SkillSetu',
-      liveUrl: null, // CONFIG: Add deployed SkillSetu Live Demo URL when hosted
-      livePlaceholderText: 'Live Demo URL Pending Deployment',
+      liveUrl: 'https://skill-setu-ten.vercel.app/',
       screenshot: null,
       previewMeta: {
         label: 'ABSTRACT ARCHITECTURE PREVIEW',
@@ -328,16 +327,16 @@ export const PORTFOLIO_CONFIG = {
       name: 'InfraSync AI',
       category: 'AI / Infrastructure Technology / Full-Stack',
       overview:
-        'An intelligent infrastructure progress monitoring architecture (Smart India Hackathon 2026 — SIH26122) connecting site observations with project schedules.',
+        'An intelligent infrastructure project monitoring platform designed to connect project schedules, ground-level observations, and progress analysis.',
       problem:
-        'Infrastructure projects frequently experience delays due to fragmented contractor reporting formats and limited visibility into real-time ground activities.',
+        'Infrastructure projects frequently face delays because of fragmented progress reporting and limited visibility into on-site activities.',
       solution:
-        'A schedule-linking intelligence layer standardizing site updates with photo, GPS, and timestamp evidence to compare planned vs. actual progress and flag delay risks.',
+        'A platform that links project schedules, ground data collection, and progress analysis with site photo documentation, GPS, and timestamp evidence to surface potential delays.',
       technicalImplementation:
-        'Proposed SIH 2026 system architecture combining React.js, Tailwind CSS, Recharts, OpenStreetMap, Node.js, Express.js, MongoDB, and a Python FastAPI service (OpenCV & scikit-learn) for milestone linking, geofenced evidence capture, and delay variance alerts.',
+        'Designed around a React.js, Tailwind CSS, Node.js, Express.js, and MongoDB architecture integrated with Python analytics services for milestone schedule linking, GPS and timestamped photo verification, and delay risk alerts.',
       contribution:
-        'Architected the full-stack technical approach, multi-discipline data normalization model, Manager–Engineer–Contractor workflow, and evidence-backed progress tracking blueprint.',
-      statusNote: 'SIH 2026 (SIH26122) technical architecture & system design',
+        'Designed the full-stack system architecture, schedule-to-execution data workflow, site observation capture model, and progress monitoring dashboard structure.',
+      statusNote: 'Full-stack infrastructure monitoring architecture',
       techStack: [
         'React.js',
         'JavaScript',
@@ -355,11 +354,11 @@ export const PORTFOLIO_CONFIG = {
       screenshot: null,
       previewMeta: {
         label: 'ABSTRACT ARCHITECTURE PREVIEW',
-        code: 'IS-SIH26122',
+        code: 'IS-MONITOR',
         nodes: ['GPS + Photo Capture', 'Schedule Linking', 'Delay Risk Engine'],
         metrics: [
           { key: 'EVIDENCE', value: 'Photo · GPS · Timestamp' },
-          { key: 'SCOPE', value: 'SIH 2026 System Architecture' },
+          { key: 'SCOPE', value: 'Schedule Linking & Delay Alerts' },
         ],
       },
     },
