@@ -83,22 +83,22 @@ export const PORTFOLIO_CONFIG = {
     {
       id: 'languages',
       title: 'Programming Languages',
-      items: ['Java', 'JavaScript'],
+      items: ['Java', 'JavaScript', 'Python'],
     },
     {
       id: 'frontend',
       title: 'Frontend Development',
-      items: ['HTML5', 'CSS3', 'React.js', 'Tailwind CSS'],
+      items: ['HTML5', 'CSS3', 'React.js', 'Tailwind CSS', 'Bootstrap', 'Vite'],
     },
     {
       id: 'backend',
       title: 'Backend Development',
-      items: ['Node.js', 'Express.js', 'REST APIs'],
+      items: ['Node.js', 'Express.js', 'REST APIs', 'FastAPI', 'JWT', 'Google OAuth'],
     },
     {
       id: 'databases-tools',
       title: 'Databases & Tools',
-      items: ['MongoDB', 'MySQL', 'Git', 'GitHub', 'Docker', 'Kubernetes', 'VS Code', 'Postman'],
+      items: ['MongoDB', 'MySQL', 'Docker', 'Git', 'GitHub', 'Vercel', 'Render', 'VS Code', 'Postman'],
     },
     {
       id: 'core-cs',
@@ -121,10 +121,10 @@ export const PORTFOLIO_CONFIG = {
       description:
         'Worked on web development assignments with an emphasis on responsive design, clean code practices, and attention to implementation details.',
       highlights: [
-        'Web development across assigned interface and feature deliverables',
-        'Responsive layouts compatible across desktop and mobile viewports',
-        'Clean, maintainable code structure and implementation precision',
-        'Consistent coordination and communication across tasks',
+        'Built and delivered responsive web modules using HTML, CSS, JavaScript, and React.js within weekly sprint deadlines',
+        'Collaborated with the development team using Git and GitHub for version control, code reviews, and debugging',
+        'Improved cross-device layout consistency by identifying and resolving responsive UI issues across screen sizes',
+        'Contributed to reusable frontend components following project requirements and sprint objectives',
       ],
     },
   ],
@@ -207,29 +207,42 @@ export const PORTFOLIO_CONFIG = {
       name: 'NeoVogue',
       category: 'Full-Stack / E-commerce',
       overview:
-        'A fashion redesign and rental marketplace connecting customers, fashion designers, and delivery partners through role-specific workflows.',
+        'A full-stack fashion transformation marketplace enabling customers to request garment redesigns, resizing, and transformations with dedicated role-based workflows.',
       problem:
         'Expensive occasionwear and fashion outfits are frequently purchased for limited use, creating avoidable financial cost and garment waste.',
       solution:
-        'A multi-role digital marketplace where customers explore sustainable fashion options and submit requests while designers manage quotations and delivery partners handle logistics.',
+        'A multi-role digital marketplace connecting customers, fashion professionals, and admins with multi-step transformation requests, draft persistence, and secure settlement workflows.',
       technicalImplementation:
-        'Implemented with React.js, Tailwind CSS, shadcn/ui primitives, Framer Motion, React Router, Recharts, TanStack React Query, and Supabase (PostgreSQL migrations and authentication) across customer, designer, and delivery partner dashboards.',
+        'Built with React.js, Node.js, Express.js, and MongoDB featuring password + Google OAuth authentication, 5-minute email OTP verification (Nodemailer), JWT route protection, Razorpay payments (order creation, HMAC-SHA256 verification, webhooks), and Cloudinary + Multer uploads deployed on Vercel and Render.',
       contribution:
-        'Built the frontend interface, interactive user components, multi-role navigation flows, responsive layouts, and deployment workflows.',
-      statusNote: 'Live application with full-stack integration',
+        'Engineered the full-stack marketplace workflows, authentication & OTP protection, Razorpay payment verification, Cloudinary media uploads, and Vercel/Render deployment.',
+      statusNote: 'Live full-stack application deployed on Vercel and Render',
       techStack: [
         'React.js',
-        'Tailwind CSS',
-        'Framer Motion',
-        'React Router',
-        'Recharts',
-        'Supabase',
+        'Node.js',
+        'Express.js',
+        'MongoDB',
+        'JWT',
+        'Google OAuth',
+        'Razorpay',
+        'Cloudinary',
       ],
       githubUrl: 'https://github.com/rajdivyanshucse/neovogue',
       liveUrl: 'https://neovouge.in',
-      screenshot: null,
+      screenshots: [
+        {
+          src: '/projects/neovogue_1.png',
+          label: 'Landing View',
+          alt: 'Preview of the NeoVogue landing page at neovouge.in',
+        },
+        {
+          src: '/projects/neovogue_2.png',
+          label: 'Request Flow',
+          alt: 'Preview of the NeoVogue customer garment transformation flow',
+        },
+      ],
       previewMeta: {
-        label: 'ABSTRACT ARCHITECTURE PREVIEW',
+        label: 'APPLICATION CAPTURE',
         code: 'NV-MARKETPLACE',
         nodes: ['Customer Portal', 'Designer Quotations', 'Delivery Fulfillment'],
         metrics: [
@@ -250,25 +263,24 @@ export const PORTFOLIO_CONFIG = {
       solution:
         'A full-stack platform offering individual and organization profiles, skill-gap analysis, job-role compatibility insights, and adaptive learning roadmaps.',
       technicalImplementation:
-        'Implemented across a React.js + Vite + Tailwind CSS + Framer Motion frontend, a Node.js + Express.js + Prisma ORM + PostgreSQL (pgvector) REST API, and a Python FastAPI + PyTorch (all-MiniLM-L6-v2) + scikit-learn semantic embedding microservice.',
+        'Built with React.js (Vite), Tailwind CSS, Node.js, Express.js (/api/v1 with Zod, Helmet, CORS, rate limiting), MongoDB, Google Sign-In, JWT access/refresh token rotation, SHA-256 hashed 6-digit Nodemailer OTPs, and an isolated Python FastAPI AI microservice (sentence-transformers, Pydantic) with deterministic fallback.',
       contribution:
-        'Developed the end-to-end application flows across onboarding, skill-gap and roadmap views, Express REST routes, Prisma data modeling, and AI service integration.',
-      statusNote: 'Implemented full-stack monorepo with local AI microservice',
+        'Developed the React interface, versioned Express REST APIs, authentication & rotating session architecture, MongoDB schemas, and FastAPI AI integration deployed across Vercel and Render.',
+      statusNote: 'Live full-stack platform with isolated FastAPI AI microservice',
       techStack: [
         'React.js',
-        'JavaScript',
         'Tailwind CSS',
-        'Framer Motion',
         'Node.js',
         'Express.js',
-        'PostgreSQL',
-        'Prisma',
+        'MongoDB',
         'Python',
         'FastAPI',
+        'JWT',
+        'Nodemailer',
       ],
       githubUrl: 'https://github.com/rajdivyanshucse/SkillSetu',
       liveUrl: 'https://skill-setu-ten.vercel.app/',
-      screenshot: null,
+      screenshots: [],
       previewMeta: {
         label: 'ABSTRACT ARCHITECTURE PREVIEW',
         code: 'SS-INTELLIGENCE',
@@ -309,10 +321,15 @@ export const PORTFOLIO_CONFIG = {
       githubPlaceholderText: 'GitHub Repo Pending Publish',
       liveUrl: null, // CONFIG: Add deployed GovConnect Live Demo URL when hosted
       livePlaceholderText: 'Live Demo URL Pending Deployment',
-      screenshot: '/projects/govconnect-preview.png',
-      screenshotAlt: 'Monochrome preview of the GovConnect citizen interoperability prototype interface',
+      screenshots: [
+        {
+          src: '/projects/govconnect-preview.png',
+          label: 'Prototype View',
+          alt: 'Preview of the GovConnect citizen interoperability prototype interface',
+        },
+      ],
       previewMeta: {
-        label: 'PROTOTYPE CAPTURE (MONOCHROME)',
+        label: 'PROTOTYPE CAPTURE',
         code: 'GC-INTEROP',
         nodes: ['Citizen Portal', 'Purpose Policy Gate', 'Audit Trail'],
         metrics: [
@@ -351,7 +368,7 @@ export const PORTFOLIO_CONFIG = {
       githubPlaceholderText: 'GitHub Repo Pending Publish',
       liveUrl: null, // CONFIG: Add InfraSync AI Live Demo URL when hosted
       livePlaceholderText: 'Live Demo URL Pending Deployment',
-      screenshot: null,
+      screenshots: [],
       previewMeta: {
         label: 'ABSTRACT ARCHITECTURE PREVIEW',
         code: 'IS-MONITOR',

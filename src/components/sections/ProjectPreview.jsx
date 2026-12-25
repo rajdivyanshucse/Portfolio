@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 
 function NeoVogueSchematic() {
@@ -157,7 +158,10 @@ function SchematicRenderer({ projectId }) {
 
 export function ProjectPreview({ project }) {
   const shouldReduceMotion = useReducedMotion();
-  const { previewMeta, screenshot, screenshotAlt } = project;
+  const [activeIndex, setActiveIndex] = useState(0);
+  const { previewMeta, screenshots = [] } = project;
+  const hasScreenshots = screenshots.length > 0;
+  const currentShot = screenshots[activeIndex] || screenshots[0];
 
   return (
     <motion.div
@@ -177,15 +181,46 @@ export function ProjectPreview({ project }) {
         </span>
       </div>
 
-      {/* Preview Body: Real Monochrome Screenshot OR CSS Architectural Schematic */}
-      {screenshot ? (
-        <div className="overflow-hidden border border-line bg-surface">
-          <img
-            src={screenshot}
-            alt={screenshotAlt || `${project.name} interface preview`}
-            loading="lazy"
-            className="aspect-[16/10] w-full object-cover object-top grayscale contrast-110 transition-transform duration-500 ease-architectural group-hover:scale-[1.02]"
-          />
+      {/* Preview Body: Real Monochrome Screenshot(s) OR CSS Architectural Schematic */}
+      {hasScreenshots && currentShot ? (
+        <div className="space-y-3">
+          <div className="overflow-hidden border border-line bg-surface">
+            <img
+              src={currentShot.src}
+              alt={currentShot.alt || `${project.name} interface preview`}
+              loading="lazy"
+              className="aspect-[16/10] w-full object-cover object-top transition-transform duration-500 ease-architectural group-hover:scale-[1.02]"
+            />
+          </div>
+
+          {screenshots.length > 1 && (
+            <div
+              className="grid grid-cols-2 gap-2"
+              role="tablist"
+              aria-label={`${project.name} screenshots`}
+            >
+              {screenshots.map((shot, idx) => {
+                const isSelected = idx === activeIndex;
+                return (
+                  <button
+                    key={shot.src}
+                    type="button"
+                    role="tab"
+                    aria-selected={isSelected}
+                    onClick={() => setActiveIndex(idx)}
+                    className={`flex items-center justify-between border px-3 py-2 text-left font-mono text-[11px] transition-colors ${
+                      isSelected
+                        ? 'border-ink bg-surface text-ink'
+                        : 'border-line bg-transparent text-ink-muted hover:border-line-strong hover:text-ink-secondary'
+                    }`}
+                  >
+                    <span className="truncate">{shot.label}</span>
+                    <span>0{idx + 1}</span>
+                  </button>
+                );
+              })}
+            </div>
+          )}
         </div>
       ) : (
         <div className="architectural-grid border border-line bg-surface-muted/40 p-4 sm:p-5">
